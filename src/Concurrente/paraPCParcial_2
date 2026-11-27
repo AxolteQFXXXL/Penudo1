@@ -1,0 +1,36 @@
+3. Pastelería
+
+Una pastelería tiene tres hornos que producen tres tipos diferentes de pasteles: A, B y C,
+con pesos diferentes: pesoA, pesoB y pesoC. Procedentes de los hornos, los pasteles se van
+situando en un mostrador común.
+Los pasteles son empaquetados en cajas. Uno o varios robots Empaquetadores toman pasteles
+del mostrador y los introducen en la caja. Cada caja puede contener un número diferente de
+pasteles siempre y cuando no se sobrepase un peso límite, denominado PesoMaximo. Por
+este motivo, antes de incluir un pastel en la caja, cada empaquetador debe asegurarse de
+que con su inclusión no se sobrepasa el peso máximo. Si no se sobrepasa el peso, se incluye
+el pastel en la caja; en otro caso, un brazo mecánico se encarga de retirar la caja que se
+estaba llenando y posteriormente la sustituye por una caja vacía.
+Tener en cuenta que se trata de llenar cada caja lo más posible, lo cual puede ser conseguido
+por uno cualquiera de los robots que intentan depositar simultáneamente algún pastel,
+de pesos que pueden variar. Se considera que no hay interferencia física entre robots que
+intentan ubicar pasteles al mismo tiempo en la caja.
+Se asume que inicialmente hay una caja vacía junto al mostrador.
+Considere las siguientes operaciones:
+    a) Retirar Caja: hace que el proceso que lo invoca quede bloqueado hasta que la caja que
+estaba siendo llenada es retirada por el brazo auxiliar. Requiere que haya una caja en la
+zona de relleno.
+
+    b) Reponer Caja: hace que el proceso que lo invoca quede bloqueado hasta que el brazo
+auxiliar coloque una caja vacía en el área de relleno. No debe haber ninguna caja en la
+zona de rellenado.
+
+    c) Tomar Pastel, retorna Peso: provoca que el proceso que lo invoca quede bloqueado hasta
+que el empaquetador toma el pastel más cercano al mostrador, indicando Peso el peso
+del mismo.
+
+d) Soltar Pastel: provoca que el proceso que lo invoca quede bloqueado hasta que el empa-
+quetador suelte el pastel que acaba de tomar en la caja del área de relleno. Es necesario
+que haya una caja en el área de rellenado, que el robot empaquetador en cuestión tenga
+un pastel y que la inclusión de ese pastel en la caja no haga sobrepasar el peso máximo
+permitido. Físicamente, no hay interferencia entre dos robots que intentan depositar
+pasteles simultáneamente en una misma caja.
